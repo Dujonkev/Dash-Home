@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Dash-Home** est ma copie de [**Dashy**](https://github.com/Lissy93/dashy), le tableau de bord auto-hébergé créé par [Lissy93](https://github.com/Lissy93) et distribué sous licence MIT. Le code n'est pas modifié : la documentation d'origine (en anglais) suit ci-dessous. Pour les nouveautés, les problèmes et les contributions, va sur le [dépôt officiel de Dashy](https://github.com/Lissy93/dashy).
+>
+> *This repository is a copy of [Dashy](https://github.com/Lissy93/dashy) by Lissy93 (MIT). The original README follows.*
+
 
 <h1 align="center">Dashy</h1>
 <p align="center">
