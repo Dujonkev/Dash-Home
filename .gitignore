@@ -6,6 +6,7 @@ node_modules
 user-data/config-backups/
 
 # local env files
+.env
 .env.local
 .env.*.local
 
